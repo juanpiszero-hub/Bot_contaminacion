@@ -33,4 +33,4 @@ async def res(ctx):
     imat = random.choice(os.listdir('images'))
     await ctx.send(f'Segun la imagen que te salio revisa con exconta para saber si lo hiciste bien.')
     
-bot.run("MTU3NzQ3MjA2TkzNA.GLjd1v.2xn40uivUIGb3lGBj9vjkdl19sumtj961dmNjc")
+bot.run("NFOWVHG34YUY2GL.45Gjd1v.2xn4ersglGsefsgth59sumt42dmNjc")
